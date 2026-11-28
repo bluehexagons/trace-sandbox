@@ -60,10 +60,14 @@ path.
 
 ## CI / Deployment
 
-| Workflow                                    | Trigger           | What it does                      |
-| ------------------------------------------- | ----------------- | --------------------------------- |
-| **CI** (`.github/workflows/ci.yml`)         | Push/PR to `main` | Lint, type-check, build, and test |
-| **Deploy** (`.github/workflows/deploy.yml`) | Push to `main`    | Build and deploy to GitHub Pages  |
+| Workflow                                    | Triggers                     | What it does                      |
+| ------------------------------------------- | ---------------------------- | --------------------------------- |
+| **CI** (`.github/workflows/ci.yml`)         | Push to `main` or manual run | Lint, type-check, build, and test |
+| **Deploy** (`.github/workflows/deploy.yml`) | Push to `main` or manual run | Build and deploy to GitHub Pages  |
+
+Run `npm run check` locally before submitting a pull request. The repository's
+Actions policy allows only maintainer pushes and manual runs to trigger these
+workflows.
 
 To enable GitHub Pages for this repository, go to **Settings → Pages** and choose **GitHub Actions** as the source.
 
